@@ -1,5 +1,7 @@
-numpy
+streamlit
 
+numpy
+pandas
 
 # Face Recognition
 scikit-learn
@@ -14,5 +16,9 @@ bcrypt
 segno
 pillow
 
-streamlit
+
+
+librosa
+
+resemblyzer
 
